@@ -6,7 +6,7 @@ It's highly suggested you start out with the Tiny Trainer or the Mighty Mini Arr
 
 Mighty Mini Arrow: 
 
-https://www.youtube.com/watch?v=cD2Ca2oskVs&t=1400s
+https://www.youtube.com/watch?v=cD2Ca2oskVs
 
 Tiny Trainer: 
 
