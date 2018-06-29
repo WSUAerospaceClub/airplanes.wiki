@@ -1,11 +1,15 @@
 You can choose any flight-test airplane you want to start working on, but for those of you who don't want to go through the process of hand-cutting the foam or making an airplane laser-cuttable here are a couple models which have already been formatted for the laser-cutter.
 
 **Simple Scout:**
+
 Download: https://drive.google.com/open?id=1OxQ0YQ67vbL6hljAEkUgDj8Yz1YrHAqN
+
 Video: https://www.youtube.com/watch?v=a4ZkLnqGeAk
 
 **Explorer:**
+
 Download: https://drive.google.com/open?id=1xZa-CJ2Pq1MRRNf5yUm4EV9qHZOAsBMi
+
 Video: https://www.youtube.com/watch?v=s6nOSeoaDOM
 
 
