@@ -1,4 +1,4 @@
-You can choose any flight-test airplane you want to start working on, but for those of you who don't want to go through the process of hand-cutting the foam or making an airplane laser-cuttable here are a couple models which have already been formatted for the laser-cutter.
+You can choose any flight-test airplane you want to start working on, but for those of you who don't want to go through the process of hand-cutting the foam or making an airplane laser-cuttable here are a few models which have already been formatted for the laser-cutter.
 
 **Simple Scout:**
 
