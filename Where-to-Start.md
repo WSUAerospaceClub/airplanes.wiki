@@ -1,16 +1,18 @@
-The best place to start as a new member of the Aerospace club with little/no experience with building airplanes is to first choose an airplane to build from this video series:
-
-https://www.youtube.com/playlist?list=PL6IuSFWz4ktvupu_gxw1vn-sjBGOkJFHV
+The best place to start as a new member of the Aerospace club with little/no experience with building airplanes is to first choose an airplane to build below.
 
 It's highly suggested you start out with the Tiny Trainer or the Mighty Mini Arrow model as they're both the easiest to put together and fly, but if you see another airplane you'd like to make the Aerospace club will do everything in it's power to accommodate you.
 
-Mighty Mini Arrow: 
+Mighty Mini Arrow (easy to build, harder to fly): 
 
-https://www.youtube.com/watch?v=cD2Ca2oskVs
+About the Plane: https://www.youtube.com/watch?v=RCTDiqrj-Nk
 
-Tiny Trainer: 
+Build: https://www.youtube.com/watch?v=cD2Ca2oskVs
 
-https://www.youtube.com/watch?v=KJWg5HJBGGc
+Tiny Trainer (longer build-time, very easy to fly): 
+
+About the Plane: https://www.youtube.com/watch?v=CjGE9oyF1qo
+
+Build: https://www.youtube.com/watch?v=KJWg5HJBGGc
 
 **All of the equipment is available through the WSU Aerospace club, so if you don't see a piece of equipment you need in the video ask around to find where you can get it.**
 
