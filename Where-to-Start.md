@@ -2,13 +2,13 @@ The best place to start as a new member of the Aerospace club with little/no exp
 
 It's highly suggested you start out with the Tiny Trainer or the Mighty Mini Arrow model as they're both the easiest to put together and fly, but if you see another airplane you'd like to make the Aerospace club will do everything in it's power to accommodate you.
 
-**Mighty Mini Arrow (easy to build, harder to fly): **
+**Mighty Mini Arrow (easy to build, harder to fly):**
 
 About the Plane: https://www.youtube.com/watch?v=RCTDiqrj-Nk
 
 Build: https://www.youtube.com/watch?v=cD2Ca2oskVs
 
-**Tiny Trainer (longer build-time, very easy to fly): **
+**Tiny Trainer (longer build-time, very easy to fly):**
 
 About the Plane: https://www.youtube.com/watch?v=CjGE9oyF1qo
 
