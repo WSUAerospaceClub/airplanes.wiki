@@ -23,3 +23,5 @@ https://www.youtube.com/playlist?list=PL6IuSFWz4ktvupu_gxw1vn-sjBGOkJFHV
 **Be sure to ask for help when you need it.  Most senior members have built one of these before.  If they haven't, they'll be able to direct you to the right person.**
 
 Happy flying!
+
+NOTE: You may be able to have your foam board airplanes mostly cut out by a CNC machine of some sort so you don't have to worry about toiling away with an exacto knife.  Ask around for details about this.
