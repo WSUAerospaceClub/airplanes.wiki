@@ -22,4 +22,4 @@ Video: https://www.youtube.com/watch?v=Yykbv4GbrYI
 Be sure to visit the Fiz to get certified for the laser-cutter room, or ask around to see if there's a certified member who can help you.
 
 Laser Cutter Settings:
-![](https://imgur.com/a/ztzwJPG)
+![Laser Cutter Settings](https://imgur.com/a/ztzwJPG)
