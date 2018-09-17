@@ -2,7 +2,7 @@ You can choose any flight-test airplane you want to start working on, but for th
 
 **Simple Scout:**
 
-Download: https://drive.google.com/open?id=1OxQ0YQ67vbL6hljAEkUgDj8Yz1YrHAqN
+Download: https://drive.google.com/open?id=14vJ_NJj1hd0DRkGQ_zrTvfcNfsCMR7kX
 
 Video: https://www.youtube.com/watch?v=a4ZkLnqGeAk
 
