@@ -1,6 +1,6 @@
 The best place to start as a new member of the Aerospace club with little/no experience with building airplanes, is to first choose a pre-designed airplane to build below. We recommend this because many new members will want to get started building a plane from scratch right away but don't yet have the techniques or know how to build one. By building one of these simple flite test planes you will learn the necessary techniques to build any plane.
 
-But before you even touch a piece of foam watch [this video playlist](https://www.youtube.com/playlist?list=PLSwiA2KBCjVp7FOhdN5Up2xwLCIUZpIqe)  to learn everything you need to know to be prepared for your first plane. It's important to watch the WHOLE playlist before starting your first build and to refer to it as you start your build.
+But **before you even touch a piece of foam watch** [this video playlist](https://www.youtube.com/playlist?list=PLSwiA2KBCjVp7FOhdN5Up2xwLCIUZpIqe)  to learn everything you need to know to be prepared for your first plane. It's important to watch the WHOLE playlist before starting your first build and to refer to it as you start your build.
 
 It's highly suggested you start out with the Tiny Trainer or the Mighty Mini Arrow model below as they're both the easiest to put together and fly. They will also make it easier to move on to a more advanced plane later.
 
