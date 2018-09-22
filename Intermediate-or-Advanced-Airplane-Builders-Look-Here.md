@@ -2,9 +2,7 @@ If you've gone through the Flitetest builds and are itching to start making your
 
 [Experimental Airlines](https://www.youtube.com/user/ExperimentalAirlines): One of the best places to look when trying to learn advanced build techniques with dollar tree foamboard
 
-
-A great playlist of Experimental Airlines videos to check out:
-https://www.youtube.com/playlist?index=1&playnext=1&list=PLF7_TAq7n85ro9yDGLXUfiMPP9cfjEMln
+Best of Experimental Airlines [Playlist](https://www.youtube.com/playlist?index=1&playnext=1&list=PLF7_TAq7n85ro9yDGLXUfiMPP9cfjEMln)
 
 RCModelReviews: A great place to learn almost everything you need to know about RC aircraft and FPV https://www.youtube.com/user/RCModelReviews/featured
 
