@@ -4,7 +4,7 @@ CUT:
 Power: 12.50
 Speed: 1.5
 PPI: 2000 HZ
-Passes:3
+Passes:1
 
 Partial Cut:
 Power Cut: 20.00
