@@ -1,6 +1,6 @@
 If you've gone through the Flitetest builds and are itching to start making your own airplanes from scratch, here are a few resources for you to check out.
 
-[Experimental Airlines](https://www.youtube.com/user/ExperimentalAirlines]: One of the best places to look when trying to learn advanced build techniques with dollar tree foamboard
+[Experimental Airlines](https://www.youtube.com/user/ExperimentalAirlines): One of the best places to look when trying to learn advanced build techniques with dollar tree foamboard
 
 
 A great playlist of Experimental Airlines videos to check out:
