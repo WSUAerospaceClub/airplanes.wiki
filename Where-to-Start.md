@@ -16,11 +16,11 @@ Build: https://www.youtube.com/watch?v=KJWg5HJBGGc
 
 **All of the equipment is available through the WSU Aerospace club, so if you don't see a piece of equipment you need in the video ask around to find where you can get it.**
 
-Then, while building your airplane in your free-time, watch this video series to learn the different factors that go into building and flying an airplane successfully:
+Then, while building your airplane in your free-time, watch this video series to learn the different parts and factors that go into building a model aircraft:
 
 https://www.youtube.com/playlist?list=PL6IuSFWz4ktvupu_gxw1vn-sjBGOkJFHV
 
-**Be sure to ask for help when you need it.  Most senior members have built one of these before.  If they haven't, they'll be able to direct you to the right person.**
+**Be sure to ask in slack for help when you need it.  Most senior members have built one of these before.  If they haven't, they'll be able to direct you to the right person.**
 
 Happy flying!
 
